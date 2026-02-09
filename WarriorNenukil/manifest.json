@@ -1,0 +1,7 @@
+{
+  "name": "Warrior_Nenukil",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/binbinmods/WarriorNenukil",
+  "description": "A mod that makes Nenukil a Warrior/Scout or just a Warrior",
+  "dependencies": ["BepInEx-BepInExPack_AcrossTheObelisk-5.4.23"]
+}
